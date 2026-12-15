@@ -1,7 +1,7 @@
 #include <SPI.h>
 #include <Adafruit_GFX.h>
 #include <Adafruit_ST7789.h>
-#include "../include/config.h"
+#include "config.h"
 constexpr uint32_t FRAME_TIME_MS = 16;
 float dotX = 120, dotY = 160;   // position calculée
 int drawnX = 120, drawnY = 160; // position affichée
